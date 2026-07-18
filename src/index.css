@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply text-gray-800 antialiased selection:bg-amber-100 selection:text-amber-900;
+  }
+}
+
+.vibrant-gradient {
+  background: linear-gradient(135deg, #FFD93D 0%, #FF8400 100%);
+}
+
+.bubble-shadow {
+  box-shadow: 0 10px 25px -5px rgba(255, 132, 0, 0.35);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border: 2px solid #FFFFFF;
+}
+
+.menu-item-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: #FF8400;
+}
+
+/* Custom modern scrollbar for the schools list and nutrition detail cards */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.45);
+}
+
